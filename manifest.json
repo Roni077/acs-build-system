@@ -1,9 +1,9 @@
 {
   "manifest_version": "2.0.0",
-  "generated_at": "2026-12-10T16:23:06Z",
+  "generated_at": "2026-12-11T17:38:34Z",
   "organization": "Roni077",
   "repository": "acs-build-system",
-  "total_builds": 134,
+  "total_builds": 135,
   "ndk_versions": [
     "30.0.16248370",
     "29.0.14206865",
@@ -57,6 +57,7 @@
     "35.0.1"
   ],
   "flutter_versions": [
+    "3.50.3",
     "3.50.2",
     "3.50.1",
     "3.50.0",
@@ -139,6 +140,17 @@
     }
   },
   "packages": [
+    {
+      "id": "flutter-sdk",
+      "architecture": "arm64-v8a",
+      "filename": "flutter_3.50.3-1_aarch64.deb",
+      "version": "3.50.3",
+      "bundle_version": "-1",
+      "url": "https://github.com/Roni077/acs-build-system/releases/download/flutter-v3.50.3-1/flutter_3.50.3-1_aarch64.deb",
+      "encrypted": false,
+      "sha256": "fb9023863e35ad0026697aab02249e94e9557564cddf0ea525786f305ec94c5b",
+      "build_type": "flutter_sdk"
+    },
     {
       "id": "flutter-sdk",
       "architecture": "arm64-v8a",
